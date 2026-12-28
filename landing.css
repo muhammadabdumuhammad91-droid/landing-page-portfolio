@@ -29,14 +29,6 @@
     --z-fixed: 100;
 }
 
-@media screen and (min-width: 768px) {
-    :root {
-        --big-font-size: 3.5rem;
-        --h2-font-size: 2rem;
-        --normal-font-size: 1rem;
-    }
-}
-
 *, ::before, ::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 
@@ -293,6 +285,25 @@ img {
     margin: 0 var(--mb2);
 }
 
+.hero {
+	background: linear-gradient(-45deg, #56b369 , #32cd32, #098762, #21fac4);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite;
+	height: 40vh;
+}
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
 /*MEDIA QUERIES*/
 
 @media screen and (min-width: 768px) {
@@ -358,21 +369,10 @@ img {
     .show { right: 0; }
 }
 
-.hero {
-	background: linear-gradient(-45deg, #56b369 , #32cd32, #098762, #21fac4);
-	background-size: 400% 400%;
-	animation: gradient 15s ease infinite;
-	height: 40vh;
-}
-
-@keyframes gradient {
-	0% {
-		background-position: 0% 50%;
-	}
-	50% {
-		background-position: 100% 50%;
-	}
-	100% {
-		background-position: 0% 50%;
-	}
+@media screen and (min-width: 768px) {
+    :root {
+        --big-font-size: 3.5rem;
+        --h2-font-size: 2rem;
+        --normal-font-size: 1rem;
+    }
 }
