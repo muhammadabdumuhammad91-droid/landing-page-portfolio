@@ -295,7 +295,7 @@ img {
 
 /*MEDIA QUERIES*/
 
-@media screen and (min-width: 769px) {
+@media screen and (min-width: 768px) {
     body { margin: 0; }
     .section { padding-top: 4rem; padding-bottom: 3rem; }
     .section-title { margin-bottom: var(--mb6); }
@@ -338,7 +338,7 @@ img {
     .kontak-container { justify-items: center; }
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 1024px) {
     .bd-grid { margin-left: auto; margin-right: auto; }
     .beranda-img { right: 10%; }
 }
