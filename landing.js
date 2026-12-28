@@ -30,20 +30,18 @@ const sr = ScrollReveal({
     reset: true
 })
 
-sr.reveal('.home-title', {} )
-sr.reveal('.button', {delay: 200} )
-sr.reveal('.home-img', {delay: 400} )
-sr.reveal('.home-social', {delay: 400,} )
+sr.reveal('.beranda-title', {})
+sr.reveal('.button', {delay: 200})
+sr.reveal('.beranda-social', {delay: 400})
 
-sr.reveal('.tentang-img', {} )
-sr.reveal('.tentang-subtitle', {delay: 200} )
-sr.reveal('.tentang-text', {delay: 400} )
+sr.reveal('.tentang-img', {})
+sr.reveal('.tentang-subtitle', {delay: 200})
+sr.reveal('.tentang-text', {delay: 400})
 
-sr.reveal('.skills-subtitle', {delay: 100} )
-sr.reveal('.skills-text', {delay: 150} )
-sr.reveal('.skills-data', {interval: 200} )
-sr.reveal('.skills-img', {delay: 400} )
+sr.reveal('.skills-subtitle', {delay: 100})
+sr.reveal('.skills-text', {delay: 150})
+sr.reveal('.skills-data', {interval: 200})
 
-sr.reveal('.work-img', {interval: 200} )
+sr.reveal('.work-img', {interval: 200})
 
-sr.reveal('.contact-input', {interval: 200} )
+sr.reveal('.kontak-input', {interval: 200})
