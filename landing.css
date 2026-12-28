@@ -338,12 +338,12 @@ img {
     .kontak-container { justify-items: center; }
 }
 
-@media screen and (min-width: 1024px) {
+@media screen and (min-width: 768px) {
     .bd-grid { margin-left: auto; margin-right: auto; }
     .beranda-img { right: 10%; }
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 767px) {
     .nav-menu {
         position: fixed;
         top: var(--header-height);
