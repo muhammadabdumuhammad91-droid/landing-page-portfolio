@@ -305,6 +305,20 @@ img {
 	}
 }
 
+/* Menu HP (CSS dasar) */
+.nav-menu {
+    position: fixed;
+    top: var(--header-height);
+    right: -100%;
+    width: 80%;
+    height: 100%;
+    padding: 2rem;
+    background-color: var(--second-color);
+    transition: .5s;
+}
+
+.show { right: 0; }
+
 /*MEDIA QUERIES*/
 
 @media screen and (min-width: 768px) {
@@ -314,6 +328,14 @@ img {
         .section-title::after { width: 80px; top: 3rem; }
 
     .nav { height: calc(var(--header-height) + 1rem); }
+    .nav-menu {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 0;
+        background-color: transparent;
+        transition: none;
+    }
     .nav-list { display: flex; padding-top: 0; }
     .nav-item { margin-left: var(--mb6); margin-bottom: 0; }
     .nav-toggle { display: none; }
@@ -338,6 +360,8 @@ img {
         text-align: initial;
     }
 
+    .skills-container { grid-template-columns: 1fr; }
+
     .tentang-img img { width: 300px; }
 
     .work-container {
@@ -355,20 +379,6 @@ img {
     .beranda-img { right: 10%; }
 }
 
-@media screen and (max-width: 767px) {
-    .nav-menu {
-        position: fixed;
-        top: var(--header-height);
-        right: -100%;
-        width: 80%;
-        height: 100%;
-        padding: 2rem;
-        background-color: var(--second-color);
-        transition: .5s;
-    }
-
-    .show { right: 0; }
-}
 
 @media screen and (min-width: 768px) {
     :root {
